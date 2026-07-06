@@ -1,0 +1,66 @@
+.hero {
+  position: relative;
+  padding: 88px 0 0 0; /* 72px navbar height, 16px navbar pad-top */
+}
+.hero .container {
+  flex-wrap: wrap;
+  align-items: center;
+  padding-block: 48px;
+}
+.hero .text {
+  width: 100%;
+  display: flex;
+  gap: 24px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.hero .text .tag {
+  transform: rotate(-3deg);
+}
+.hero .text h2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 1;
+}
+.hero .text h2 span:nth-child(2) {
+  color: var(--accent-orange);
+}
+.hero .text h2 span:nth-child(3) {
+  color: var(--accent-blue);
+}
+.hero .text p {
+  padding: 16px;
+  font-size: 26px;
+  font-weight: 500;
+}
+.hero .text .buttons {
+  display: flex;
+  gap: 24px;
+}
+.hero .text .buttons .btn {
+  gap: 8px;
+}
+.hero .image {
+  width: 100%;
+  position: relative;
+  height: 400px;
+  transform: rotate(2deg);
+  flex-grow: 1;
+  z-index: 2;
+}
+.hero .image .tag {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  transform: rotate(10deg);
+}
+.hero .image img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}

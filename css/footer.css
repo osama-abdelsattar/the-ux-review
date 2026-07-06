@@ -1,0 +1,88 @@
+.footer .container {
+  flex-direction: column;
+}
+.footer .top-section {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+.footer .top-section .page-info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.footer .top-section .page-info .head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.footer .top-section .page-info .head img {
+  width: 60px;
+  padding: 12px;
+}
+.footer .top-section .categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 0;
+  flex-grow: 1;
+}
+.footer .top-section .categories h2 {
+  width: 100%;
+}
+.footer .top-section .newsletter {
+  width: 100%;
+}
+.footer .top-section .newsletter form input {
+  background-color: transparent;
+  outline: none;
+  border: 1px solid var(--white);
+  color: var(--white);
+}
+.footer .top-section .newsletter form button {
+  font-weight: 700;
+  justify-content: center;
+}
+.footer .top-section .newsletter form input,
+.footer .top-section .newsletter form button {
+  padding: 16px;
+  font-size: 16px;
+  font-family: inherit;
+}
+.footer .top-section .newsletter,
+.footer .top-section .newsletter form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.footer .bottom-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 0;
+  font-weight: 500;
+}
+.footer .bottom-section .copyright {
+  text-align: center;
+}
+.footer .bottom-section .policies {
+  flex-grow: 0.25;
+  display: flex;
+  justify-content: space-evenly;
+}
+.footer .bottom-section .copyright,
+.footer .bottom-section .policies {
+  width: 100%;
+}
+.footer .top-section .categories span,
+.footer .bottom-section .policies span {
+  opacity: 0.5;
+  cursor: pointer;
+  transition: opacity 0.2s ease-in-out;
+}
+.footer .top-section .categories span:hover,
+.footer .bottom-section .policies span:hover {
+  opacity: 1;
+}

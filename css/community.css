@@ -1,0 +1,88 @@
+.community .container {
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-evenly;
+}
+.community .left-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  flex-grow: 0.4;
+}
+.community .left-section h3 {
+  font-size: 32px;
+  font-weight: 800;
+}
+.community .left-section p {
+  padding: 16px;
+  font-weight: 600;
+}
+.community .left-section .features {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.community .left-section .features li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.community .left-section .features li img {
+  width: 40px;
+  padding: 8px;
+  border: 2px solid var(--black);
+}
+.community .left-section .features li:nth-of-type(1) img {
+  background-color: var(--accent-red);
+}
+.community .left-section .features li:nth-of-type(2) img {
+  background-color: var(--accent-teal);
+}
+.community .left-section .features li:nth-of-type(3) img {
+  background-color: var(--accent-green);
+}
+.community .left-section .features li:nth-of-type(4) img {
+  background-color: var(--accent-cyan);
+}
+.community .left-section .features li span {
+  font-size: 16px;
+  font-weight: 600;
+}
+.community .right-section {
+  width: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 24px;
+  flex-grow: 0.6;
+}
+.community .right-section h3 {
+  font-size: 28px;
+  font-weight: 800;
+  width: 100%;
+}
+.community .right-section .card {
+  width: 100%;
+  padding: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 16px;
+  flex-grow: 1;
+}
+.community .right-section .card blockquote {
+  width: 100%;
+  font-weight: 600;
+}
+.community .right-section .card .image {
+  width: 50px;
+  border: 2px solid var(--black);
+}
+.community .right-section .card .title {
+  flex-grow: 1;
+}
+.community .right-section .card .title span {
+  color: var(--gray);
+}

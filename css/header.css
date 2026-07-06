@@ -1,0 +1,87 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 11000;
+  border-bottom: 2px solid var(--black);
+}
+.header .container {
+  justify-content: space-between;
+  align-items: center;
+  height: 72px;
+  font-size: 14px;
+}
+.header .logo h1 {
+  font-size: 28px;
+  font-weight: 800;
+}
+.header .logo h1 span {
+  color: var(--accent-orange);
+}
+.header .icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  gap: 4px 0;
+  border-radius: 4px;
+}
+.header .icon span {
+  height: 2px;
+  width: 50%;
+}
+.header .nav li a {
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+.header .nav li a:hover {
+  color: var(--accent-orange);
+}
+.header .main-nav li img {
+  width: 20px;
+}
+.header .mobile-nav .nav-container {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 33.333333333%;
+  padding: 32px;
+  gap: 16px;
+  min-width: fit-content;
+  background-color: var(--white);
+  display: flex;
+  flex-direction: column;
+}
+.header .mobile-nav .nav-container .head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 16px;
+  border-top: 2px solid var(--black);
+  border-bottom: 2px solid var(--black);
+}
+.header .mobile-nav .nav-container .icon {
+  border: 2px solid var(--black);
+  padding: 8px 12px;
+}
+.header .mobile-nav .nav-container .icon svg {
+  width: 20px;
+}
+.header .mobile-nav .nav-container .links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.header .mobile-nav .nav-container .mobile-btn {
+  display: block;
+  text-align: center;
+}
+.header .main-nav,
+.header .btn {
+  display: none;
+}

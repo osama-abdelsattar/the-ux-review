@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>The UX Review Blog</title>
+    <!-- Page Icon -->
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Main Selectors -->
+    <link rel="stylesheet" href="css/main.css" />
+    <!-- Header Style -->
+    <link rel="stylesheet" href="css/header.css" />
+    <!-- Hero Style -->
+    <link rel="stylesheet" href="css/hero.css" />
+    <!-- Articles Style -->
+    <link rel="stylesheet" href="css/articles.css" />
+    <!-- Authors Style -->
+    <link rel="stylesheet" href="css/authors.css" />
+    <!-- Community Style -->
+    <link rel="stylesheet" href="css/community.css" />
+    <!-- Footer Style -->
+    <link rel="stylesheet" href="css/footer.css" />
+    <!-- Global Classes -->
+    <link rel="stylesheet" href="css/global.css" />
+    <!-- Media Queries for Responsive Design -->
+    <link rel="stylesheet" href="css/media.css" />
+  </head>
+  <body>
+    <!-- Navbar Section -->
+    <div class="header even" id="header">
+      <div class="container">
+        <div class="logo">
+          <h1>
+            <a href="#hero">The UX <span>Review</span></a>
+          </h1>
+        </div>
+        <a href="#mobile-nav" class="icon b-shadow-3">
+          <span class="bg-black"></span>
+          <span class="bg-black"></span>
+          <span class="bg-black"></span>
+        </a>
+        <ul class="nav main-nav uppercase">
+          <li><a href="#hero">Home</a></li>
+          <li><img alt="" src="images/icons/star-solid-full.png" /></li>
+          <li><a href="#latest">Latest Articles</a></li>
+          <li><img alt="" src="images/icons/star-solid-full.png" /></li>
+          <li><a href="#authors">Authors</a></li>
+          <li><img alt="" src="images/icons/star-solid-full.png" /></li>
+          <li><a href="#community">Community</a></li>
+        </ul>
+        <div class="action btn btn-accent b-shadow-3 uppercase">
+          <a href="#community">Subscribe now</a>
+        </div>
+        <div class="nav mobile-nav" id="mobile-nav">
+          <div class="nav-container uppercase">
+            <div class="head">
+              <h2>Menu</h2>
+              <a href="#" class="icon b-shadow-3">
+                <svg
+                  class="svg-inline--fa fa-xmark"
+                  aria-hidden="true"
+                  focusable="false"
+                  data-prefix="fas"
+                  data-icon="xmark"
+                  role="img"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 384 512"
+                  data-fa-i2svg
+                >
+                  <path
+                    fill="currenr"
+                    d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+            <ul class="links">
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#latest">Latest Articles</a></li>
+              <li><a href="#authors">Authors</a></li>
+              <li><a href="#community">Community</a></li>
+            </ul>
+            <div class="btn btn-accent mobile-btn b-shadow-3">
+              <a href="#community">Subscribe now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Hero Section -->
+    <div class="hero section odd" id="hero">
+      <div class="container">
+        <div class="text xl-50">
+          <span class="tag heading-tag bg-black b-shadow-3 uppercase"
+            >🔥Trending Now</span
+          >
+          <h2 class="t-shadow-3 uppercase">
+            <span>Brutal</span>
+            <span>Thoughts</span>
+            <span>Bold Ideas</span>
+          </h2>
+          <p class="bg-white b-shadow-3">
+            Raw, unfiltered content about tech, design, and culture. No
+            sugar-coating, just pure truth that hits different.
+          </p>
+          <div class="buttons">
+            <div class="btn btn-lg bg-black b-shadow-3 uppercase">
+              <img alt="" src="images/icons/rocket-solid-full.png" /> Start
+              Reading
+            </div>
+            <div class="btn btn-lg bg-white b-shadow-3 uppercase">
+              <img alt="" src="images/icons/play-solid-full.png" /> Watch Intro
+            </div>
+          </div>
+        </div>
+        <div class="image b-shadow-8 xl-33">
+          <span class="tag bg-blue b-shadow-3 uppercase">Featured</span>
+          <img alt="" src="images/hero-img.png" />
+        </div>
+      </div>
+    </div>
+    <!-- Latest Articles Section -->
+    <div class="articles section even" id="latest">
+      <div class="container">
+        <div class="left-section xl-50">
+          <div class="heading uppercase">
+            <h2>Latest Articles</h2>
+            <span class="tag heading-tag bg-black b-shadow-3 uppercase"
+              >🔥Fresh Content</span
+            >
+          </div>
+          <div class="article b-shadow-3">
+            <div class="image lg-33">
+              <span class="tag bg-red b-shadow-3 uppercase">New</span>
+              <img alt="" src="images/user-engagement-2.jpg" />
+            </div>
+            <div class="content lg-50">
+              <span class="tag bg-lightred b-shadow-3 uppercase">Tech</span>
+              <h3>Why Your Website Needs More Edge</h3>
+              <p>
+                Exploring the psychological impact of bold, unapologetic design
+                choices on user engagement and brand perception in the digital
+                age.
+              </p>
+              <div class="info">
+                <span>
+                  <img alt="" src="images/icons/user-solid-full.png" /> By Alex
+                  Brutal
+                </span>
+                <span>
+                  <img alt="" src="images/icons/calendar-solid-full.png" /> Jan
+                  8, 2025
+                </span>
+                <span>
+                  <img alt="" src="images/icons/clock-solid-full.png" /> 5 Min
+                  read
+                </span>
+                <span>
+                  <img alt="" src="images/icons/heart-solid-full-red.png" /> 127
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="article b-shadow-3">
+            <div class="image lg-33">
+              <span class="tag bg-blue b-shadow-3 uppercase">Hot</span>
+              <img alt="" src="images/guide-to-typography.avif" />
+            </div>
+            <div class="content lg-50">
+              <span class="tag bg-lightblue b-shadow-3 uppercase">Design</span>
+              <h3>Typography That Screams</h3>
+              <p>
+                How to choose and implement bold typography that commands
+                attention without sacrificing readability or user experience.
+              </p>
+              <div class="info">
+                <span>
+                  <img alt="" src="images/icons/user-solid-full.png" /> By
+                  Arnold Reeve
+                </span>
+                <span>
+                  <img alt="" src="images/icons/calendar-solid-full.png" /> Jan
+                  6, 2025
+                </span>
+                <span>
+                  <img alt="" src="images/icons/clock-solid-full.png" /> 7 Min
+                  read
+                </span>
+                <span>
+                  <img alt="" src="images/icons/heart-solid-full-red.png" /> 87
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="article b-shadow-3">
+            <div class="image lg-33">
+              <span class="tag bg-green b-shadow-3 uppercase">Viral</span>
+              <img alt="" src="images/anti-instagram.jpg" />
+            </div>
+            <div class="content lg-50">
+              <span class="tag bg-lightgreen b-shadow-3 uppercase"
+                >Culture</span
+              >
+              <h3>The Anti-Instagram Movement</h3>
+              <p>
+                Young creators are abandoning polished feeds for raw, authentic
+                content that celebrates imperfection and real human connection.
+              </p>
+              <div class="info">
+                <span>
+                  <img alt="" src="images/icons/user-solid-full.png" /> By Mike
+                  Edge
+                </span>
+                <span>
+                  <img alt="" src="images/icons/calendar-solid-full.png" /> Jan
+                  4, 2025
+                </span>
+                <span>
+                  <img alt="" src="images/icons/clock-solid-full.png" /> 4 Min
+                  read
+                </span>
+                <span>
+                  <img alt="" src="images/icons/heart-solid-full-red.png" /> 203
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="btn btn-lg bg-black b-shadow-3 uppercase">
+            <span>+</span>Load More Articles
+          </div>
+        </div>
+        <div class="right-section xl-33">
+          <div class="trending b-shadow-8">
+            <h2 class="uppercase">Trending Now</h2>
+            <div class="item md-33 xl-100">
+              <div class="num">01</div>
+              <div class="trend">
+                <h3>The Death of Minimalism</h3>
+                <p>12.5K reads | 🔥 Trending</p>
+              </div>
+            </div>
+            <div class="item md-33 xl-100">
+              <span class="num">02</span>
+              <div class="trend">
+                <h3>Chaos as a Design System</h3>
+                <p>8.2K reads | ⚡ Rising</p>
+              </div>
+            </div>
+            <div class="item md-33 xl-100">
+              <span class="num">03</span>
+              <div class="trend">
+                <h3>Digital Rebellion</h3>
+                <p>6.7K reads | 💥 Hot</p>
+              </div>
+            </div>
+          </div>
+          <div class="filters b-shadow-8">
+            <div class="category bg-yellow active b-shadow-3 uppercase">
+              All
+            </div>
+            <div class="category bg-lightred b-shadow-3 uppercase">
+              Tech (24)
+            </div>
+            <div class="category bg-lightblue b-shadow-3 uppercase">
+              Design (18)
+            </div>
+            <div class="category bg-lightgreen b-shadow-3 uppercase">
+              Culture (15)
+            </div>
+            <div class="category bg-lightorange b-shadow-3 uppercase">
+              Opinion (12)
+            </div>
+            <div class="category bg-lightteal b-shadow-3 uppercase">
+              Tutorials (9)
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Authors Section -->
+    <div class="authors section odd" id="authors">
+      <div class="container">
+        <div class="heading">
+          <h2 class="uppercase">Meet The Authors</h2>
+          <p>The rebels behind the brutal truth</p>
+        </div>
+        <div class="card bg-lightyellow b-shadow-3 lg-33 xl-25">
+          <div class="tag bg-yellow uppercase b-shadow-3">Founder</div>
+          <div class="image">
+            <img src="images/avatar-1.jpg" alt="Alex Brutal Picture" />
+          </div>
+          <div class="title">
+            <h3>Alex Brutal</h3>
+            <span>Tech Critic & Design Rebel</span>
+          </div>
+          <p class="description">
+            Destroying conventional wisdom one article at a time. 10+ years
+            fighting the good fight against boring design and corporate BS.
+          </p>
+          <div class="links">
+            <a class="bg-black" target="_blank" href="https://x.com">
+              <img
+                alt=""
+                src="images/icons/twitter-brands-solid-full.png"
+                class="link twitter"
+              />
+            </a>
+            <a class="bg-black" target="_blank" href="https://linkedin.com">
+              <img
+                alt=""
+                src="images/icons/linkedin-brands-solid-full.png"
+                class="link linkedin"
+              />
+            </a>
+            <a class="bg-black" target="_blank" href="https://instagram.com">
+              <img
+                alt=""
+                src="images/icons/instagram-brands-solid-full.png"
+                class="link instagram"
+              />
+            </a>
+          </div>
+        </div>
+        <div class="card bg-lightgreen b-shadow-3 lg-33 xl-25">
+          <div class="tag bg-darkgreen uppercase b-shadow-3">Lead</div>
+          <div class="image">
+            <img src="images/avatar-2.jpg" alt="Arnold Reeve Picture" />
+          </div>
+          <div class="title">
+            <h3>Arnold Reeve</h3>
+            <span>UX Anarchist & Visual Provocateur</span>
+          </div>
+          <p class="description">
+            Challenging design norms and creating chaos that actually works.
+            Former corporate designer turned rebel with a cause.
+          </p>
+          <div class="links">
+            <a class="bg-black" target="_blank" href="https://x.com">
+              <img
+                alt=""
+                src="images/icons/twitter-brands-solid-full.png"
+                class="link twitter"
+              />
+            </a>
+            <a class="bg-black" target="_blank" href="https://linkedin.com">
+              <img
+                alt=""
+                src="images/icons/linkedin-brands-solid-full.png"
+                class="link linkedin"
+              />
+            </a>
+            <a class="bg-black" target="_blank" href="https://instagram.com">
+              <img
+                alt=""
+                src="images/icons/instagram-brands-solid-full.png"
+                class="link instagram"
+              />
+            </a>
+          </div>
+        </div>
+        <div class="card bg-lightblue b-shadow-3 lg-33 xl-25">
+          <div class="tag bg-blue uppercase b-shadow-3">Viral</div>
+          <div class="image">
+            <img src="images/avatar-3.jpg" alt="Mike Edge Picture" />
+          </div>
+          <div class="title">
+            <h3>Mike Edge</h3>
+            <span>Cultural Critic & Trend Destroyer</span>
+          </div>
+          <p class="description">
+            Dissecting digital culture and exposing the truth behind viral
+            trends. No filter, just facts that cut through the noise.
+          </p>
+          <div class="links">
+            <a class="bg-black" target="_blank" href="https://x.com">
+              <img
+                alt=""
+                src="images/icons/twitter-brands-solid-full.png"
+                class="link twitter"
+              />
+            </a>
+            <a class="bg-black" target="_blank" href="https://linkedin.com">
+              <img
+                alt=""
+                src="images/icons/linkedin-brands-solid-full.png"
+                class="link linkedin"
+              />
+            </a>
+            <a class="bg-black" target="_blank" href="https://instagram.com">
+              <img
+                alt=""
+                src="images/icons/instagram-brands-solid-full.png"
+                class="link instagram"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Community Section -->
+    <div class="community section even" id="community">
+      <div class="container">
+        <div class="heading">
+          <h2 class="uppercase">Join The Rebellion</h2>
+          <p>Where rebels gather to change the digital world</p>
+        </div>
+        <div class="left-section lg-33">
+          <h3 class="uppercase">Become part of something bigger</h3>
+          <p class="bg-white b-shadow-3">
+            Join thousands of designers, developers, and digital rebels who are
+            tired of the same old boring content. Our community is where raw
+            ideas meet bold execution and real change happens.
+          </p>
+          <ul class="features">
+            <li>
+              <img alt="" src="images/icons/check-solid-full.png" />
+              <span
+                >Weekly brutal insights newsletter with exclusive content</span
+              >
+            </li>
+            <li>
+              <img alt="" src="images/icons/discord-brands-solid-full.png" />
+              <span
+                >Exclusive community Discord access for real-time
+                discussions</span
+              >
+            </li>
+            <li>
+              <img alt="" src="images/icons/star-solid-full-white.png" />
+              <span>Early access to new articles before they go public</span>
+            </li>
+            <li>
+              <img alt="" src="images/icons/pen-solid-full.png" />
+              <span>Submit your own brutal takes and get featured</span>
+            </li>
+          </ul>
+          <div class="btn btn-lg bg-black b-shadow-3 uppercase">
+            Join now - it's free
+          </div>
+        </div>
+        <div class="right-section b-shadow-8 lg-33">
+          <h3 class="uppercase">What repels are saying</h3>
+          <div class="card bg-lightyellow b-shadow-3 md-33 lg-100 xxl-33">
+            <blockquote>
+              "Finally, a blog that tells it like it is. No corporate BS, just
+              pure truth about what's really happening in tech. This is the
+              wake-up call our industry needed."
+            </blockquote>
+            <div class="image">
+              <img src="images/avatar-4.avif" alt="Mark T. Photo" />
+            </div>
+            <div class="title">
+              <h4>Mark T.</h4>
+              <span>Senior Designer at Meta</span>
+            </div>
+          </div>
+          <div class="card bg-lightgreen b-shadow-3 md-33 lg-100 xxl-33">
+            <blockquote>
+              "The UX Review changed how I think about design. It's raw, honest,
+              and exactly what our industry needs. Every article challenges my
+              assumptions."
+            </blockquote>
+            <div class="image">
+              <img src="images/avatar-5.jpg" alt="Alex M. Photo" />
+            </div>
+            <div class="title">
+              <h4>Alex M.</h4>
+              <span>Lead Developer at Stripe</span>
+            </div>
+          </div>
+          <div class="card bg-lightblue b-shadow-3 md-33 lg-100 xxl-33">
+            <blockquote>
+              "The most authentic voice in digital culture. Every article
+              challenges my assumptions and makes me think differently about the
+              work I do."
+            </blockquote>
+            <div class="image">
+              <img src="images/avatar-6.avif" alt="James K. Photo" />
+            </div>
+            <div class="title">
+              <h4>James K.</h4>
+              <span>Creative Director at Adobe</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer -->
+    <div class="footer section bg-black">
+      <div class="container">
+        <div class="top-section">
+          <div class="page-info xl-33">
+            <div class="head">
+              <img
+                alt=""
+                class="bg-white"
+                src="images/icons/pen-nib-solid-full.png"
+              />
+              <h2 class="uppercase">The UX Review</h2>
+            </div>
+            <p>
+              Raw, unfiltered thoughts on tech, design, and digital culture. No
+              compromise, no corporate speak, just brutal truth that matters.
+            </p>
+          </div>
+          <div class="categories md-25">
+            <h2 class="uppercase">Categories</h2>
+            <span class="uppercase md-100">Tech</span>
+            <span class="uppercase md-100">Design</span>
+            <span class="uppercase md-100">Culture</span>
+            <span class="uppercase md-100">Opinion</span>
+            <span class="uppercase md-100">Tutorials</span>
+          </div>
+          <div class="newsletter md-66 xl-33">
+            <h2 class="uppercase">Newsletter</h2>
+            <p>
+              Get brutal insights delivered weekly. No spam, just truth that
+              cuts through the noise.
+            </p>
+            <form>
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email Address"
+                required
+              />
+              <button
+                class="btn btn-accent b-shadow-3-accent uppercase"
+                type="submit"
+              >
+                Subscribe
+              </button>
+            </form>
+          </div>
+        </div>
+        <hr />
+        <div class="bottom-section">
+          <div class="copyright xl-50">
+            © 2025 The UX Review. ALL RIGHTS RESERVED. STAY BRUTAL.
+          </div>
+          <div class="policies xl-33">
+            <span>Privacy Policy</span>
+            <span>Terms of Use</span>
+            <span>Cookie Policy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
